@@ -46,7 +46,6 @@ public class Point {
    */
   @Override
   public String toString() {
-    // TODO
     return "(" + this.getX() + ", " + this.getY() + ")";
   }
 
